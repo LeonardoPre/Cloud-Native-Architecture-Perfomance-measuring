@@ -32,7 +32,7 @@ kubectl get pods -n monitoring
 4. To monitor you need to add the service monitors. You can do this by applying the servicemonitor yaml files in the service-monitoring directory:
 
 ```bash
-kubectl apply -f service-monitoring/ -n monitoring
+kubectl apply -f servicemonitors/ -n monitoring
 ```
 
 5. You can now access the Prometheus UI by port-forwarding the Prometheus server service:
@@ -45,4 +45,11 @@ kubectl port-forward svc/prometheus-kube-prometheus-prometheus -n monitoring 909
 
 ```bash
 kubectl port-forward svc/prometheus-grafana -n monitoring 3000:80
+```
+
+You will then get prompted for a username and password. The default credentials are:
+
+```
+user: admin
+password: prom-operator
 ```
