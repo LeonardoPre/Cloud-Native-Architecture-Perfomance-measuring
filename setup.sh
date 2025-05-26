@@ -1,8 +1,15 @@
 #!/bin/bash
 set -e
 
+
 REPO_URL="git@git.tu-berlin.de:cnae_group_9/robot_shop_sue.git"
-REPO_DIR="robot-shop"
+
+if [ -z "$1" ]; then
+    REPO_DIR="robot-shop"
+else
+    REPO_DIR="$1"
+fi
+
 
 # Check if Minikube is running
 echo "Checking if Minikube is running..."

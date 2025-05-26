@@ -2,6 +2,16 @@
 
 ## Prometheus Setup
 
+### Option 1: Shell Script
+
+Make sure there is no monitoring namespace before running the script. Then run the script from the root of the repository:
+
+```bash
+./start_prometheus.sh servicemonitors/
+```
+
+### Option 2: Manual Setup
+
 Once the Robot Shop is running you can set up Prometheus to scrape the metrics from the Robot Shop. For this you need to add the helm repo to another namespace:
 
 1. Create a namespace for monitoring:
@@ -35,16 +45,18 @@ kubectl get pods -n monitoring
 kubectl apply -f servicemonitors/ -n monitoring
 ```
 
-5. You can now access the Prometheus UI by port-forwarding the Prometheus server service:
+## Accessing Prometheus and Grafana
+
+1. You can now access the Prometheus UI by port-forwarding the Prometheus server service:
 
 ```bash
 kubectl port-forward svc/prometheus-kube-prometheus-prometheus -n monitoring 9090:9090
 ```
 
-6. To use Grafana for visualization, you can port-forward the Grafana service:
+2. To use Grafana for visualization, you can port-forward the Grafana service:
 
 ```bash
-kubectl port-forward svc/prometheus-grafana -n monitoring 3000:80
+kubectl port-forward svc/prometheus-grafana 3000:80 -n monitoring
 ```
 
 You will then get prompted for a username and password. The default credentials are:

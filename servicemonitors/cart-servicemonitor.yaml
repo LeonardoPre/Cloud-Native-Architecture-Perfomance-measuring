@@ -8,12 +8,12 @@ metadata:
 spec:
   selector:
     matchLabels:
-      service: web
+      service: cart
   namespaceSelector:
     matchNames:
       - robot-shop
   endpoints:
   - port: http
-    path: /api/cart/metrics
+    path: /metrics
     interval: 15s
   
