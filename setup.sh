@@ -44,7 +44,7 @@ echo "Installing Helm chart for robot-shop..."
 helm install robot-shop "$REPO_DIR/K8s/helm" --namespace robot-shop --create-namespace
 
 # Expose the web service
-echo "Exposing the web service in Minikube..."
-minikube service web -n robot-shop &
+echo "Exposing the web service in Minikube with: "
+echo "minikube service web -n robot-shop &"
 
 echo "Setup completed successfully!"
