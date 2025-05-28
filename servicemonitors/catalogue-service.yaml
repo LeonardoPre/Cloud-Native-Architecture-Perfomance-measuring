@@ -1,0 +1,18 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: catalogue-servicemonitor
+  namespace: monitoring
+  labels:
+    release: prometheus
+spec:
+  selector:
+    matchLabels:
+      service: catalogue
+  namespaceSelector:
+    matchNames:
+      - robot-shop
+  endpoints:
+  - port: http
+    path: /metrics
+    interval: 15s
