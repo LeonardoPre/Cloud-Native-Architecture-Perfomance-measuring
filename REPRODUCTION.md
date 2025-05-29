@@ -7,7 +7,7 @@
 Make sure there is no monitoring namespace before running the script. Then run the script from the root of the repository:
 
 ```bash
-./start_prometheus.sh servicemonitors/
+./start_prometheus.sh servicemonitors/ prometheus-rbac.yaml
 ```
 
 ### Option 2: Manual Setup
