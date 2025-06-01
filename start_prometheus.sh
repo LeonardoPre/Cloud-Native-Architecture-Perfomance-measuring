@@ -4,7 +4,7 @@ service_monitors_dir="$1"
 prometheus_rbac_file="$2"
 
 
-if [ -z "$service_monitors_dir" || -z "$prometheus_rbac_file"]; then
+if [ -z "$service_monitors_dir" ] || [ -z "$prometheus_rbac_file" ]; then
     echo "Usage: $0 <path_to_service_monitors_directory> <prometheus_rbac_file>"
     exit 1
 fi
