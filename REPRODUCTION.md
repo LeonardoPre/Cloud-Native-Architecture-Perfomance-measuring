@@ -72,3 +72,40 @@ The following script deploys an OpenTelemetry Collector and Jaeger into the `rob
 
 ```bash
 ./deploy-jaeger.sh
+```
+
+# Locust Setup
+The follwing commads were used to load test using Locust:
+
+Installing Locust:
+
+```bash
+pip install locust
+```
+Running Locust with the web interface with our custom Locustfile:
+
+```bash
+locust -f locustfile.py --host http://SHOPIP:SHOPPORT/
+```
+
+To run the spike test:
+```bash
+locust -f locustfile_spike.py --host http://SHOPIP:SHOPPORT/
+```
+
+# Locust Setup
+As explained in the report we did run four tests. Bleow are the settings used to run the Locust load testing. We did each test twice one time with out the autscaler enable and a secont time with the HPA atkiv, The resaon for that is that the autoscaling script needs to be run manually. The test results can be found in the folder test_results.
+
+For the Basic Performance Test and the Soak Test we used a maxium amout of user that wouldnt crash any service.
+Vanilla:
+    Basic Performance Test: 50 max user with a ramp up of 5 user per second for 10 minutes
+    Soak Test: 50 max user with a ramp up of 5 user per second for 25 minutes
+    Spike Test: 50 base user and three spikes of 1000 user with a qiuck ramp up over 5 minutes
+    Stress Test: 1000 max user with a ramp up of 100 user per second for 10 minutes
+
+For this test we doubled the maxium amout of user for the Basic Performance Test and the Soak test to see how if and extra replica also menas twice the performance.
+With HPA:
+    Basic Performance Test: 100 max user with a ramp up of 5 user per second for 10 minutes
+    Soak Test: 100 max user with a ramp up of 5 user per second for 25 minutes
+    Spike Test: 50 base user and three spikes of 1000 user with a qiuck ramp up over 5 minutes
+    Stress Test: 1000 max user with a ramp up of 100 user per second for 10 minutes
