@@ -1,0 +1,10 @@
+Method,Name,Error,Occurrences
+GET,/api/shipping/cities/:code,HTTPError('504 Server Error: Gateway Time-out for url: /api/shipping/cities/:code'),20
+GET,/api/shipping/codes,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/codes'),18
+GET,/api/shipping/codes,HTTPError('504 Server Error: Gateway Time-out for url: /api/shipping/codes'),7
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('404 Client Error: Not Found for url: /api/cart/add/:uuid/:sku/:qty'),2515
+POST,/api/shipping/confirm/:uuid,HTTPError('504 Server Error: Gateway Time-out for url: /api/shipping/confirm/:uuid'),44
+GET,/api/shipping/cities/:code,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/cities/:code'),53
+GET,/api/shipping/calc/:city_uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/calc/:city_uuid'),10
+POST,/api/shipping/confirm/:uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/confirm/:uuid'),6
+POST,/api/payment/pay/:uuid,HTTPError('400 Client Error: BAD REQUEST for url: /api/payment/pay/:uuid'),50

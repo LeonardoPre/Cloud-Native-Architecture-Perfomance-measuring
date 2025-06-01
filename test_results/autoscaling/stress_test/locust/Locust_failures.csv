@@ -1,0 +1,27 @@
+Method,Name,Error,Occurrences
+GET,/api/catalogue/product/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/product/:sku'),131
+PUT,/api/ratings/api/rate/:sku/:score,HTTPError('502 Server Error: Bad Gateway for url: /api/ratings/api/rate/:sku/:score'),270
+GET,/api/shipping/cities/:code,HTTPError('504 Server Error: Gateway Time-out for url: /api/shipping/cities/:code'),84
+GET,/api/catalogue/product/:sku,HTTPError('500 Server Error: Internal Server Error for url: /api/catalogue/product/:sku'),1
+GET,/api/shipping/codes,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/codes'),243
+PUT,/api/ratings/api/rate/:sku/:score,HTTPError('500 Server Error: Internal Server Error for url: /api/ratings/api/rate/:sku/:score'),31
+GET,/api/catalogue/categories,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/categories'),103
+POST,/api/shipping/confirm/:uuid,HTTPError('404 Client Error:  for url: /api/shipping/confirm/:uuid'),637
+GET,/api/shipping/codes,HTTPError('504 Server Error: Gateway Time-out for url: /api/shipping/codes'),863
+PUT,/api/ratings/api/rate/:sku/:score,HTTPError('504 Server Error: Gateway Time-out for url: /api/ratings/api/rate/:sku/:score'),226
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('500 Server Error: Internal Server Error for url: /api/cart/add/:uuid/:sku/:qty'),216
+GET,/api/ratings/api/fetch/:sku,HTTPError('504 Server Error: Gateway Time-out for url: /api/ratings/api/fetch/:sku'),1636
+GET,/api/cart/update/:uuid/:sku/2,HTTPError('502 Server Error: Bad Gateway for url: /api/cart/update/:uuid/:sku/2'),34
+GET,/api/catalogue/products,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/products'),356
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('404 Client Error: Not Found for url: /api/cart/add/:uuid/:sku/:qty'),5965
+POST,/api/shipping/confirm/:uuid,HTTPError('504 Server Error: Gateway Time-out for url: /api/shipping/confirm/:uuid'),357
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('502 Server Error: Bad Gateway for url: /api/cart/add/:uuid/:sku/:qty'),1138
+GET,/api/cart/cart/:uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/cart/cart/:uuid'),156
+GET,/api/shipping/calc/:city_uuid,HTTPError('504 Server Error: Gateway Time-out for url: /api/shipping/calc/:city_uuid'),18
+GET,/api/shipping/cities/:code,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/cities/:code'),49
+GET,/api/shipping/calc/:city_uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/calc/:city_uuid'),12
+GET,/api/catalogue/categories,HTTPError('500 Server Error: Internal Server Error for url: /api/catalogue/categories'),2
+GET,/api/ratings/api/fetch/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/ratings/api/fetch/:sku'),1689
+POST,/api/shipping/confirm/:uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/confirm/:uuid'),252
+POST,/api/payment/pay/:uuid,HTTPError('400 Client Error: BAD REQUEST for url: /api/payment/pay/:uuid'),1165
+GET,/api/catalogue/products,HTTPError('500 Server Error: Internal Server Error for url: /api/catalogue/products'),12
