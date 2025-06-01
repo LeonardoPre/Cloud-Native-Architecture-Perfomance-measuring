@@ -94,7 +94,7 @@ locust -f locustfile_spike.py --host http://SHOPIP:SHOPPORT/
 ```
 
 # Locust Setup
-As explained in the report we did run four tests. Bleow are the settings used to run the Locust load testing. We did each test twice one time with out the autscaler enable and a secont time with the HPA atkiv, The resaon for that is that the autoscaling script needs to be run manually. The test results can be found in the folder test_results. <br>
+As explained in the report we did run four tests. Bleow are the settings used to run the Locust load testing. This can be done via web interfave or cli. We did each test twice one time with out the autscaler enable and a secont time with the HPA atkiv, The resaon for that is that the autoscaling script needs to be run manually. The test results can be found in the folder test_results. <br>
 
 For the Basic Performance Test and the Soak Test we used a maxium amout of user that wouldnt crash any service. <br>
 
