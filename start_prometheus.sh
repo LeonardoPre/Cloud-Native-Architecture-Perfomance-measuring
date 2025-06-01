@@ -1,9 +1,11 @@
 #!/bin/bash
 
 service_monitors_dir="$1"
+prometheus_rbac_file="$2"
 
-if [ -z "$service_monitors_dir" ]; then
-    echo "Usage: $0 <path_to_service_monitors_directory>"
+
+if [ -z "$service_monitors_dir" ] || [ -z "$prometheus_rbac_file" ]; then
+    echo "Usage: $0 <path_to_service_monitors_directory> <prometheus_rbac_file>"
     exit 1
 fi
 
@@ -33,7 +35,7 @@ echo "Applying ServiceMonitors from $service_monitors_dir..."
 kubectl apply -f "$service_monitors_dir" -n monitoring
 
 echo "Applying RBAC for Prometheus..."
-kubectl apply -f prometheus-rbac.yaml
+kubectl apply -f "$prometheus_rbac_file"
 
 echo "Prometheus setup completed successfully!"
 echo "To port forward Prometheus and Grafana check the README.md file."
