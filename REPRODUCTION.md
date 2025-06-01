@@ -65,3 +65,10 @@ You will then get prompted for a username and password. The default credentials 
 user: admin
 password: prom-operator
 ```
+
+# Jaeger Setup
+
+The following script deploys an OpenTelemetry Collector and Jaeger into the `robot-shop` namespace.
+
+```bash
+./deploy-jaeger.sh
