@@ -1,0 +1,20 @@
+Method,Name,Error,Occurrences
+GET,/api/catalogue/product/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/product/:sku'),83
+GET,/api/shipping/cities/:code,HTTPError('504 Server Error: Gateway Time-out for url: /api/shipping/cities/:code'),1
+GET,/api/catalogue/products,HTTPError('504 Server Error: Gateway Time-out for url: /api/catalogue/products'),5
+GET,/api/catalogue/categories,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/categories'),8
+POST,/api/shipping/confirm/:uuid,HTTPError('404 Client Error:  for url: /api/shipping/confirm/:uuid'),5
+GET,/api/shipping/codes,HTTPError('504 Server Error: Gateway Time-out for url: /api/shipping/codes'),5
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('504 Server Error: Gateway Time-out for url: /api/cart/add/:uuid/:sku/:qty'),22
+GET,/api/catalogue/product/:sku,HTTPError('504 Server Error: Gateway Time-out for url: /api/catalogue/product/:sku'),2
+GET,/api/catalogue/categories,HTTPError('504 Server Error: Gateway Time-out for url: /api/catalogue/categories'),4
+GET,/api/catalogue/products,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/products'),128
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('404 Client Error: Not Found for url: /api/cart/add/:uuid/:sku/:qty'),884
+POST,/api/shipping/confirm/:uuid,HTTPError('504 Server Error: Gateway Time-out for url: /api/shipping/confirm/:uuid'),3
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('502 Server Error: Bad Gateway for url: /api/cart/add/:uuid/:sku/:qty'),2676
+GET,/api/shipping/cities/:code,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/cities/:code'),6
+GET,/api/shipping/calc/:city_uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/calc/:city_uuid'),1
+POST,/api/shipping/confirm/:uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/confirm/:uuid'),4
+POST,/api/payment/pay/:uuid,HTTPError('400 Client Error: BAD REQUEST for url: /api/payment/pay/:uuid'),8
+GET,/api/catalogue/products,HTTPError('500 Server Error: Internal Server Error for url: /api/catalogue/products'),2
+GET,/api/cart/cart/:uuid,HTTPError('504 Server Error: Gateway Time-out for url: /api/cart/cart/:uuid'),4

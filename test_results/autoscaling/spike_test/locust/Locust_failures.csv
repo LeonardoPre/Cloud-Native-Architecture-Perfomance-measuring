@@ -1,0 +1,21 @@
+Method,Name,Error,Occurrences
+GET,/api/catalogue/product/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/product/:sku'),6
+GET,/api/catalogue/products,HTTPError('504 Server Error: Gateway Time-out for url: /api/catalogue/products'),33
+PUT,/api/ratings/api/rate/:sku/:score,HTTPError('500 Server Error: Internal Server Error for url: /api/ratings/api/rate/:sku/:score'),3
+GET,/api/catalogue/categories,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/categories'),198
+POST,/api/shipping/confirm/:uuid,HTTPError('404 Client Error:  for url: /api/shipping/confirm/:uuid'),7
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('504 Server Error: Gateway Time-out for url: /api/cart/add/:uuid/:sku/:qty'),30
+GET,/api/catalogue/product/:sku,HTTPError('504 Server Error: Gateway Time-out for url: /api/catalogue/product/:sku'),3
+GET,/api/catalogue/categories,HTTPError('504 Server Error: Gateway Time-out for url: /api/catalogue/categories'),7
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('500 Server Error: Internal Server Error for url: /api/cart/add/:uuid/:sku/:qty'),759
+GET,/api/cart/update/:uuid/:sku/2,HTTPError('502 Server Error: Bad Gateway for url: /api/cart/update/:uuid/:sku/2'),2
+GET,/api/catalogue/products,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/products'),1064
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('404 Client Error: Not Found for url: /api/cart/add/:uuid/:sku/:qty'),1740
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('502 Server Error: Bad Gateway for url: /api/cart/add/:uuid/:sku/:qty'),2064
+GET,/api/cart/cart/:uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/cart/cart/:uuid'),11
+GET,/api/shipping/cities/:code,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/cities/:code'),7
+GET,/api/catalogue/categories,HTTPError('500 Server Error: Internal Server Error for url: /api/catalogue/categories'),5
+POST,/api/shipping/confirm/:uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/confirm/:uuid'),2
+POST,/api/payment/pay/:uuid,HTTPError('400 Client Error: BAD REQUEST for url: /api/payment/pay/:uuid'),9
+GET,/api/catalogue/products,HTTPError('500 Server Error: Internal Server Error for url: /api/catalogue/products'),3
+POST,/api/payment/pay/:uuid,HTTPError('500 Server Error: INTERNAL SERVER ERROR for url: /api/payment/pay/:uuid'),2

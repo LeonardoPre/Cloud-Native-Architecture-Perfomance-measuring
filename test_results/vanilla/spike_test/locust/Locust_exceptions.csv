@@ -1,0 +1,77 @@
+Count,Message,Traceback,Nodes
+7,Expecting value: line 1 column 1 (char 0),"  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 385, in execute_task
+    task(self)
+  File ""/home/max/Desktop/CNAE/performance_measuring/locust/locustfile_spike.py"", line 93, in choose_shipping
+    cities = self.client.get(f""/api/shipping/cities/{code['code']}"", name=""/api/shipping/cities/:code"").json()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/requests/models.py"", line 978, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+",local
+1,'NoneType' object has no attribute 'url',"  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 385, in execute_task
+    task(self)
+  File ""/home/max/Desktop/CNAE/performance_measuring/locust/locustfile_spike.py"", line 93, in choose_shipping
+    cities = self.client.get(f""/api/shipping/cities/{code['code']}"", name=""/api/shipping/cities/:code"").json()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/clients.py"", line 252, in get
+    return self.request(""GET"", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/clients.py"", line 196, in request
+    url = request_before_redirect.url  # type: ignore
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+",local
+1,Expecting value: line 1 column 1 (char 0),"  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 385, in execute_task
+    task(self)
+  File ""/home/max/Desktop/CNAE/performance_measuring/locust/locustfile_spike.py"", line 95, in choose_shipping
+    self.shipping = self.client.get(f""/api/shipping/calc/{city['uuid']}"", name=""/api/shipping/calc/:city_uuid"").json()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/requests/models.py"", line 978, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+",local
+3,Expecting value: line 1 column 1 (char 0),"  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 385, in execute_task
+    task(self)
+  File ""/home/max/Desktop/CNAE/performance_measuring/locust/locustfile_spike.py"", line 102, in checkout
+    cart = self.client.get(f""/api/cart/cart/{self.uuid}"", name=""/api/cart/cart/:uuid"").json()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/requests/models.py"", line 978, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+",local
+5,Expecting value: line 1 column 1 (char 0),"  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 385, in execute_task
+    task(self)
+  File ""/home/max/Desktop/CNAE/performance_measuring/locust/locustfile_spike.py"", line 91, in choose_shipping
+    codes = self.client.get(""/api/shipping/codes"", name=""/api/shipping/codes"").json()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/requests/models.py"", line 978, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+",local
+1,Expecting value: line 1 column 1 (char 0),"  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/locust/user/task.py"", line 385, in execute_task
+    task(self)
+  File ""/home/max/Desktop/CNAE/performance_measuring/locust/locustfile_spike.py"", line 76, in update_random_item
+    cart = self.client.get(f""/api/cart/cart/{self.uuid}"", name=""/api/cart/cart/:uuid"").json()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/home/max/anaconda3/lib/python3.12/site-packages/requests/models.py"", line 978, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+",local
