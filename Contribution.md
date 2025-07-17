@@ -12,3 +12,10 @@ Georg:
 - Rewriting user, cart, shipping, catalogue services from JS and Java to Go
 - Optimizing Dockerfiles for dispatch, user, cart, catalogue services
 - Improving the plots for the result analysis
+
+Max:
+- Locust file for the benchmark
+- Benchmark selection
+- Rewriting the autoscaling
+- Updating the diffrent software version
+- fixing some minor bugs for skkafold to run etc.
