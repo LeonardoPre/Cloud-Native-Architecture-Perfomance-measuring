@@ -11,4 +11,4 @@ Georg:
 - Adding Prometheus endpoints to the dispatch service
 - Rewriting user, cart, shipping, catalogue services from JS and Java to Go
 - Optimizing Dockerfiles for dispatch, user, cart, catalogue services
-- Improving the plots for the plots
+- Improving the plots for the result analysis
