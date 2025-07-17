@@ -25,3 +25,10 @@ Adham:
 - Merged Payment & Dispatch Services
 - Integrated new merged services in the full system
 - Optimized Docker Pods for new merged services deployment
+
+Elias:
+- Added Edge Location Caching
+- Added Strategic Pod Placement
+- Added Jaeger (and later removed it)
+- Handled everything related to AWS and Terraform
+- Benchmarked the different refactorings in AWS
