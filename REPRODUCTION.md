@@ -111,3 +111,9 @@ For this test we doubled the maxium amout of user for the Basic Performance Test
     **Soak Test:** 100 max user with a ramp up of 5 user per second for 25 minutes <br>
     **Spike Test:** 50 base user and three spikes of 1000 user with a qiuck ramp up over 5 minutes <br>
     **Stress Test:** 1000 max user with a ramp up of 100 user per second for 10 minutes <br>
+
+
+# Benchmarking
+
+Our benchmark is designed to evaluate the performance of the application running on AWS EKS.  
+All related scripts can be found in the `benchmarking` directory.
