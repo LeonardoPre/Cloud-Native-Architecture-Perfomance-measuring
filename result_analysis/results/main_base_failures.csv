@@ -1,0 +1,9 @@
+Method,Name,Error,Occurrences
+GET,/,RemoteDisconnected('Remote end closed connection without response'),12
+GET,/api/catalogue/product/:sku,RemoteDisconnected('Remote end closed connection without response'),3
+GET,/api/catalogue/categories,RemoteDisconnected('Remote end closed connection without response'),8
+GET,/api/ratings/api/fetch/:sku,RemoteDisconnected('Remote end closed connection without response'),168
+GET,/api/catalogue/products,RemoteDisconnected('Remote end closed connection without response'),14
+GET,/api/ratings/api/fetch/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/ratings/api/fetch/:sku'),29
+POST,/api/shipping/confirm/:uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/confirm/:uuid'),2
+POST,/api/shipping/confirm/:uuid,HTTPError('500 Server Error: Internal Server Error for url: /api/shipping/confirm/:uuid'),58

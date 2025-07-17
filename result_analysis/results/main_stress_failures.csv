@@ -1,0 +1,59 @@
+Method,Name,Error,Occurrences
+GET,/api/shipping/cities/:code,HTTPError('500 Server Error: Internal Server Error for url: /api/shipping/cities/:code'),15
+GET,/api/user/uniqueid,RemoteDisconnected('Remote end closed connection without response'),15
+GET,/api/cart/cart/:uuid,"ConnectionResetError(54, 'Connection reset by peer')",1
+GET,/api/shipping/cities/:code,"ConnectionResetError(54, 'Connection reset by peer')",1
+GET,/api/catalogue/categories,"ConnectionResetError(54, 'Connection reset by peer')",12
+GET,/api/user/uniqueid,"gaierror(8, 'nodename nor servname provided, or not known')",195
+GET,/api/cart/add/:uuid/:sku/:qty,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to aa9c464654d8c449596aa647cdc3d3cb-1286329481.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",6
+GET,/api/catalogue/product/:sku,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to aa9c464654d8c449596aa647cdc3d3cb-1286329481.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",61
+GET,/,RemoteDisconnected('Remote end closed connection without response'),206
+POST,/api/shipping/confirm/:uuid,"gaierror(8, 'nodename nor servname provided, or not known')",7
+GET,/api/catalogue/product/:sku,RemoteDisconnected('Remote end closed connection without response'),126
+GET,/api/shipping/calc/:city_uuid,HTTPError('404 Client Error: Not Found for url: /api/shipping/calc/:city_uuid'),2
+GET,/api/user/uniqueid,"ConnectionResetError(54, 'Connection reset by peer')",22
+GET,/api/catalogue/products,"gaierror(8, 'nodename nor servname provided, or not known')",14263
+GET,/api/cart/cart/:uuid,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to aa9c464654d8c449596aa647cdc3d3cb-1286329481.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",9
+GET,/api/catalogue/categories,RemoteDisconnected('Remote end closed connection without response'),105
+GET,/api/ratings/api/fetch/:sku,RemoteDisconnected('Remote end closed connection without response'),7826
+GET,/api/ratings/api/fetch/:sku,"gaierror(8, 'nodename nor servname provided, or not known')",5114
+PUT,/api/ratings/api/rate/:sku/:score,"gaierror(8, 'nodename nor servname provided, or not known')",196
+POST,/api/shipping/confirm/:uuid,RemoteDisconnected('Remote end closed connection without response'),30
+GET,/api/cart/update/:uuid/:sku/2,"gaierror(8, 'nodename nor servname provided, or not known')",1
+GET,/api/user/uniqueid,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to aa9c464654d8c449596aa647cdc3d3cb-1286329481.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",34
+GET,/api/cart/cart/:uuid,"gaierror(8, 'nodename nor servname provided, or not known')",33
+GET,/api/catalogue/categories,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to aa9c464654d8c449596aa647cdc3d3cb-1286329481.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",21
+POST,/api/shipping/confirm/:uuid,"ConnectionResetError(54, 'Connection reset by peer')",4
+GET,/api/ratings/api/fetch/:sku,"ConnectionResetError(54, 'Connection reset by peer')",14
+GET,/api/shipping/codes,"gaierror(8, 'nodename nor servname provided, or not known')",341
+GET,/api/shipping/calc/:city_uuid,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to aa9c464654d8c449596aa647cdc3d3cb-1286329481.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",1
+GET,/api/shipping/codes,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to aa9c464654d8c449596aa647cdc3d3cb-1286329481.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",10
+GET,/api/catalogue/categories,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/categories'),1
+GET,/api/cart/cart/:uuid,RemoteDisconnected('Remote end closed connection without response'),9
+GET,/api/shipping/codes,RemoteDisconnected('Remote end closed connection without response'),12
+POST,/api/shipping/confirm/:uuid,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to aa9c464654d8c449596aa647cdc3d3cb-1286329481.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",2
+GET,/api/cart/add/:uuid/:sku/:qty,RemoteDisconnected('Remote end closed connection without response'),41
+GET,/api/shipping/calc/:city_uuid,"gaierror(8, 'nodename nor servname provided, or not known')",40
+GET,/api/catalogue/products,"ConnectionResetError(54, 'Connection reset by peer')",25
+GET,/,"gaierror(8, 'nodename nor servname provided, or not known')",10708
+GET,/api/shipping/cities/:code,RemoteDisconnected('Remote end closed connection without response'),5
+POST,/api/payment/pay/:uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/payment/pay/:uuid'),28
+GET,/api/ratings/api/fetch/:sku,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to aa9c464654d8c449596aa647cdc3d3cb-1286329481.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",32
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('502 Server Error: Bad Gateway for url: /api/cart/add/:uuid/:sku/:qty'),3
+GET,/api/catalogue/products,RemoteDisconnected('Remote end closed connection without response'),286
+GET,/,"ConnectionResetError(54, 'Connection reset by peer')",117
+GET,/api/shipping/codes,HTTPError('500 Server Error: Internal Server Error for url: /api/shipping/codes'),15
+PUT,/api/ratings/api/rate/:sku/:score,"ConnectionResetError(54, 'Connection reset by peer')",1
+GET,/api/shipping/cities/:code,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/cities/:code'),10
+GET,/,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to aa9c464654d8c449596aa647cdc3d3cb-1286329481.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",191
+GET,/api/catalogue/categories,"gaierror(8, 'nodename nor servname provided, or not known')",6593
+GET,/api/catalogue/products,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to aa9c464654d8c449596aa647cdc3d3cb-1286329481.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",44
+POST,/api/shipping/confirm/:uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/confirm/:uuid'),23
+GET,/api/catalogue/product/:sku,"gaierror(8, 'nodename nor servname provided, or not known')",5141
+GET,/api/cart/add/:uuid/:sku/:qty,"gaierror(8, 'nodename nor servname provided, or not known')",168
+PUT,/api/ratings/api/rate/:sku/:score,RemoteDisconnected('Remote end closed connection without response'),1053
+GET,/api/shipping/codes,"ConnectionResetError(54, 'Connection reset by peer')",11
+GET,/api/catalogue/product/:sku,"ConnectionResetError(54, 'Connection reset by peer')",77
+GET,/api/shipping/calc/:city_uuid,"ConnectionResetError(54, 'Connection reset by peer')",2
+GET,/api/cart/add/:uuid/:sku/:qty,"ConnectionResetError(54, 'Connection reset by peer')",12
+POST,/api/shipping/confirm/:uuid,HTTPError('500 Server Error: Internal Server Error for url: /api/shipping/confirm/:uuid'),318
