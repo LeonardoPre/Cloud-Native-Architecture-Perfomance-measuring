@@ -19,3 +19,9 @@ Max:
 - Rewriting the autoscaling
 - Updating the diffrent software version
 - fixing some minor bugs for skkafold to run etc.
+
+Adham:
+- Merged User & Cart Services
+- Merged Payment & Dispatch Services
+- Integrated new merged services in the full system
+- Optimized Docker Pods for new merged services deployment
