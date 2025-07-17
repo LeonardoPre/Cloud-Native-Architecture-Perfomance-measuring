@@ -1,0 +1,9 @@
+Method,Name,Error,Occurrences
+GET,/api/user/uniqueid,RemoteDisconnected('Remote end closed connection without response'),30
+GET,/,RemoteDisconnected('Remote end closed connection without response'),44
+GET,/api/catalogue/categories,RemoteDisconnected('Remote end closed connection without response'),23
+GET,/api/ratings/api/fetch/:sku,RemoteDisconnected('Remote end closed connection without response'),62
+GET,/api/cart/add/:uuid/:sku/:qty,RemoteDisconnected('Remote end closed connection without response'),2
+GET,/api/shipping/cities/:code,RemoteDisconnected('Remote end closed connection without response'),1
+GET,/api/catalogue/products,RemoteDisconnected('Remote end closed connection without response'),11
+PUT,/api/ratings/api/rate/:sku/:score,RemoteDisconnected('Remote end closed connection without response'),20

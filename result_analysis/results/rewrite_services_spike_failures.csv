@@ -1,0 +1,15 @@
+Method,Name,Error,Occurrences
+GET,/api/user/uniqueid,RemoteDisconnected('Remote end closed connection without response'),1
+GET,/,RemoteDisconnected('Remote end closed connection without response'),7
+GET,/api/catalogue/product/:sku,RemoteDisconnected('Remote end closed connection without response'),7
+GET,/api/user/uniqueid,"ConnectionResetError(54, 'Connection reset by peer')",72
+GET,/api/catalogue/categories,RemoteDisconnected('Remote end closed connection without response'),10
+GET,/api/ratings/api/fetch/:sku,RemoteDisconnected('Remote end closed connection without response'),8
+GET,/api/cart/add/:uuid/:sku/:qty,RemoteDisconnected('Remote end closed connection without response'),4
+GET,/api/shipping/cities/:code,RemoteDisconnected('Remote end closed connection without response'),6
+GET,/api/catalogue/products,RemoteDisconnected('Remote end closed connection without response'),10
+GET,/,"ConnectionResetError(54, 'Connection reset by peer')",133
+GET,/api/shipping/codes,HTTPError('500 Server Error: Internal Server Error for url: /api/shipping/codes'),4
+PUT,/api/ratings/api/rate/:sku/:score,RemoteDisconnected('Remote end closed connection without response'),1
+GET,/api/catalogue/product/:sku,"ConnectionResetError(54, 'Connection reset by peer')",1
+POST,/api/shipping/confirm/:uuid,HTTPError('500 Server Error: Internal Server Error for url: /api/shipping/confirm/:uuid'),18

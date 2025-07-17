@@ -1,0 +1,15 @@
+Method,Name,Error,Occurrences
+GET,/api/catalogue/product/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/product/:sku'),1
+GET,/api/shipping/calc/:city_uuid,RemoteDisconnected('Remote end closed connection without response'),7
+GET,/api/catalogue/product/:sku,RemoteDisconnected('Remote end closed connection without response'),18
+GET,/api/catalogue/categories,RemoteDisconnected('Remote end closed connection without response'),106
+GET,/api/ratings/api/fetch/:sku,RemoteDisconnected('Remote end closed connection without response'),1164
+GET,/api/shipping/codes,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/codes'),1
+GET,/api/catalogue/products (discover),RemoteDisconnected('Remote end closed connection without response'),113
+GET,/api/shipping/codes,RemoteDisconnected('Remote end closed connection without response'),6
+GET,/api/cart/add/:uuid/:sku/:qty,RemoteDisconnected('Remote end closed connection without response'),69
+GET,/api/ratings/api/fetch/:sku,HTTPError('504 Server Error: Gateway Time-out for url: /api/ratings/api/fetch/:sku'),1
+GET,/api/shipping/cities/:code,RemoteDisconnected('Remote end closed connection without response'),7
+GET,/api/catalogue/products,RemoteDisconnected('Remote end closed connection without response'),89
+GET,/api/shipping/calc/:city_uuid,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/calc/:city_uuid'),3
+PUT,/api/ratings/api/rate/:sku/:score,RemoteDisconnected('Remote end closed connection without response'),25

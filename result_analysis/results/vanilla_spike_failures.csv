@@ -1,0 +1,16 @@
+Method,Name,Error,Occurrences
+GET,/api/catalogue/product/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/product/:sku'),6
+GET,/api/shipping/calc/:city_uuid,RemoteDisconnected('Remote end closed connection without response'),1
+GET,/,RemoteDisconnected('Remote end closed connection without response'),74
+GET,/api/user/uniqueid,"ConnectionResetError(54, 'Connection reset by peer')",12
+GET,/api/catalogue/categories,RemoteDisconnected('Remote end closed connection without response'),15
+GET,/api/ratings/api/fetch/:sku,RemoteDisconnected('Remote end closed connection without response'),88
+GET,/api/shipping/codes,RemoteDisconnected('Remote end closed connection without response'),4
+GET,/api/cart/add/:uuid/:sku/:qty,RemoteDisconnected('Remote end closed connection without response'),41
+GET,/api/catalogue/products,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/products'),9
+GET,/api/shipping/cities/:code,RemoteDisconnected('Remote end closed connection without response'),3
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('502 Server Error: Bad Gateway for url: /api/cart/add/:uuid/:sku/:qty'),1
+GET,/api/catalogue/products,RemoteDisconnected('Remote end closed connection without response'),6
+GET,/,"ConnectionResetError(54, 'Connection reset by peer')",44
+GET,/api/catalogue/products,HTTPError('500 Server Error: Internal Server Error for url: /api/catalogue/products'),1
+PUT,/api/ratings/api/rate/:sku/:score,RemoteDisconnected('Remote end closed connection without response'),20

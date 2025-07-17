@@ -1,0 +1,13 @@
+Method,Name,Error,Occurrences
+GET,/api/catalogue/product/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/product/:sku'),4
+GET,/api/ratings/api/fetch/:sku,RemoteDisconnected('Remote end closed connection without response'),3256
+GET,/api/catalogue/product/:sku,HTTPError('500 Server Error: Internal Server Error for url: /api/catalogue/product/:sku'),1
+GET,/api/shipping/codes,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/codes'),24
+GET,/api/catalogue/categories,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/categories'),1
+GET,/api/shipping/codes,RemoteDisconnected('Remote end closed connection without response'),5
+GET,/api/ratings/api/fetch/:sku,HTTPError('504 Server Error: Gateway Time-out for url: /api/ratings/api/fetch/:sku'),1
+GET,/api/catalogue/products,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/products'),21
+GET,/api/shipping/cities/:code,RemoteDisconnected('Remote end closed connection without response'),6
+GET,/api/catalogue/products,RemoteDisconnected('Remote end closed connection without response'),2
+GET,/api/shipping/cities/:code,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/cities/:code'),18
+PUT,/api/ratings/api/rate/:sku/:score,RemoteDisconnected('Remote end closed connection without response'),59

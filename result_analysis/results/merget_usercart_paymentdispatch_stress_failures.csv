@@ -1,0 +1,51 @@
+Method,Name,Error,Occurrences
+GET,/api/user/uniqueid,RemoteDisconnected('Remote end closed connection without response'),597
+GET,/api/catalogue/categories,"ConnectionResetError(54, 'Connection reset by peer')",1
+GET,/api/user/uniqueid,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",960
+GET,/api/user/uniqueid,"gaierror(8, 'nodename nor servname provided, or not known')",12
+GET,/api/catalogue/product/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/product/:sku'),869
+GET,/api/cart/cart/:uuid,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",5
+GET,/api/catalogue/products,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",6097
+GET,/,RemoteDisconnected('Remote end closed connection without response'),4890
+GET,/api/catalogue/product/:sku,RemoteDisconnected('Remote end closed connection without response'),2209
+GET,/api/ratings/api/fetch/:sku,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",1107
+GET,/api/catalogue/products,"gaierror(8, 'nodename nor servname provided, or not known')",41
+GET,/api/catalogue/categories,RemoteDisconnected('Remote end closed connection without response'),6197
+GET,/api/ratings/api/fetch/:sku,RemoteDisconnected('Remote end closed connection without response'),1028
+PUT,/api/ratings/api/rate/:sku/:score,HTTPError('502 Server Error: Bad Gateway for url: /api/ratings/api/rate/:sku/:score'),303
+GET,/api/catalogue/products (discover),HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/products (discover)'),1015
+GET,/api/catalogue/product/:sku,HTTPError('500 Server Error: Internal Server Error for url: /api/catalogue/product/:sku'),3
+GET,/api/ratings/api/fetch/:sku,"gaierror(8, 'nodename nor servname provided, or not known')",2
+PUT,/api/ratings/api/rate/:sku/:score,"gaierror(8, 'nodename nor servname provided, or not known')",1
+GET,/api/shipping/codes,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/codes'),195
+PUT,/api/ratings/api/rate/:sku/:score,HTTPError('500 Server Error: Internal Server Error for url: /api/ratings/api/rate/:sku/:score'),214
+GET,/api/catalogue/products (discover),RemoteDisconnected('Remote end closed connection without response'),6918
+GET,/api/ratings/api/fetch/:sku,"ReadTimeout(ReadTimeoutError(""HTTPConnectionPool(host='ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com', port=8080): Read timed out. (read timeout=None)""))",1
+GET,/api/catalogue/categories,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/categories'),2467
+GET,/api/cart/cart/:uuid,RemoteDisconnected('Remote end closed connection without response'),2
+GET,/api/shipping/codes,RemoteDisconnected('Remote end closed connection without response'),266
+GET,/api/cart/add/:uuid/:sku/:qty,RemoteDisconnected('Remote end closed connection without response'),2805
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('500 Server Error: Internal Server Error for url: /api/cart/add/:uuid/:sku/:qty'),3262
+GET,/api/catalogue/products (discover),"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",952
+GET,/,"ReadTimeout(ReadTimeoutError(""HTTPConnectionPool(host='ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com', port=8080): Read timed out. (read timeout=None)""))",1
+GET,/api/catalogue/products,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/products'),3916
+GET,/api/catalogue/categories,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",3017
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('404 Client Error: Not Found for url: /api/cart/add/:uuid/:sku/:qty'),6
+GET,/api/catalogue/products,"ConnectionResetError(54, 'Connection reset by peer')",2
+GET,/,"gaierror(8, 'nodename nor servname provided, or not known')",34
+PUT,/api/ratings/api/rate/:sku/:score,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",438
+GET,/api/catalogue/products,RemoteDisconnected('Remote end closed connection without response'),9773
+GET,/,"ConnectionResetError(54, 'Connection reset by peer')",2
+GET,/api/catalogue/products,"ReadTimeout(ReadTimeoutError(""HTTPConnectionPool(host='ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com', port=8080): Read timed out. (read timeout=None)""))",2
+GET,/api/catalogue/product/:sku,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",1370
+GET,/api/catalogue/categories,HTTPError('500 Server Error: Internal Server Error for url: /api/catalogue/categories'),10
+GET,/api/ratings/api/fetch/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/ratings/api/fetch/:sku'),174
+GET,/api/catalogue/categories,"gaierror(8, 'nodename nor servname provided, or not known')",18
+GET,/,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",5631
+GET,/api/catalogue/products,HTTPError('500 Server Error: Internal Server Error for url: /api/catalogue/products'),19
+GET,/api/cart/add/:uuid/:sku/:qty,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",1253
+GET,/api/catalogue/product/:sku,"gaierror(8, 'nodename nor servname provided, or not known')",7
+GET,/api/cart/add/:uuid/:sku/:qty,"gaierror(8, 'nodename nor servname provided, or not known')",5
+PUT,/api/ratings/api/rate/:sku/:score,RemoteDisconnected('Remote end closed connection without response'),378
+GET,/api/cart/cart/:uuid,HTTPError('404 Client Error: Not Found for url: /api/cart/cart/:uuid'),2
+GET,/api/shipping/codes,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to ae14a6b7ab83d4ecd89dfb0ce7548ec3-1528270774.eu-central-1.elb.amazonaws.com timed out. (connect timeout=None)')",269
