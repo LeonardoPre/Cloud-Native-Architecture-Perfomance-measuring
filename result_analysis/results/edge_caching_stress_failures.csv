@@ -1,0 +1,18 @@
+Method,Name,Error,Occurrences
+GET,/api/user/uniqueid,"gaierror(8, 'nodename nor servname provided, or not known')",54
+GET,/api/catalogue/product/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/product/:sku'),16105
+PUT,/api/ratings/api/rate/:sku/:score,"gaierror(8, 'nodename nor servname provided, or not known')",10
+GET,/api/shipping/codes,HTTPError('502 Server Error: Bad Gateway for url: /api/shipping/codes'),2
+GET,/api/shipping/codes,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to dddk2rw7fn8jn.cloudfront.net timed out. (connect timeout=None)')",42
+GET,/api/shipping/codes,HTTPError('504 Server Error: Gateway Time-out for url: /api/shipping/codes'),4
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('504 Server Error: Gateway Time-out for url: /api/cart/add/:uuid/:sku/:qty'),1969
+GET,/api/catalogue/product/:sku,HTTPError('504 Server Error: Gateway Time-out for url: /api/catalogue/product/:sku'),20087
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('500 Server Error: Internal Server Error for url: /api/cart/add/:uuid/:sku/:qty'),1919
+GET,/,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to dddk2rw7fn8jn.cloudfront.net timed out. (connect timeout=None)')",3040
+GET,/api/ratings/api/fetch/:sku,HTTPError('504 Server Error: Gateway Time-out for url: /api/ratings/api/fetch/:sku'),41279
+PUT,/api/ratings/api/rate/:sku/:score,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to dddk2rw7fn8jn.cloudfront.net timed out. (connect timeout=None)')",268
+GET,/,"gaierror(8, 'nodename nor servname provided, or not known')",166
+GET,/api/cart/add/:uuid/:sku/:qty,HTTPError('502 Server Error: Bad Gateway for url: /api/cart/add/:uuid/:sku/:qty'),132
+PUT,/api/ratings/api/rate/:sku/:score,HTTPError('504 Server Error: Gateway Timeout for url: /api/ratings/api/rate/:sku/:score'),55
+GET,/api/ratings/api/fetch/:sku,HTTPError('502 Server Error: Bad Gateway for url: /api/ratings/api/fetch/:sku'),1078
+GET,/api/user/uniqueid,"ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x....>, 'Connection to dddk2rw7fn8jn.cloudfront.net timed out. (connect timeout=None)')",1094

@@ -1,0 +1,6 @@
+Method,Name,Error,Occurrences
+GET,/api/shipping/calc/:city_uuid,RemoteDisconnected('Remote end closed connection without response'),5
+GET,/api/ratings/api/fetch/:sku,RemoteDisconnected('Remote end closed connection without response'),3254
+GET,/api/shipping/codes,RemoteDisconnected('Remote end closed connection without response'),5
+GET,/api/shipping/cities/:code,RemoteDisconnected('Remote end closed connection without response'),24
+PUT,/api/ratings/api/rate/:sku/:score,RemoteDisconnected('Remote end closed connection without response'),391
