@@ -1,6 +1,14 @@
-Leonardo: 
-- Prometheus Implementation, 
+Leonardo:
+
+- Prometheus Implementation,
 - Rewriting Services Payment/ Rabbit MQ Client from python to Golang
 - Optimzing docker images of shipping and payment
-- creating the merged branch of the most promising refactorrings 
+- creating the merged branch of the most promising refactorrings
 - creating result plots and plots for image sizes
+
+Georg:
+
+- Adding Prometheus endpoints to the dispatch service
+- Rewriting user, cart, shipping, catalogue services from JS and Java to Go
+- Optimizing Dockerfiles for dispatch, user, cart, catalogue services
+- Improving the plots for the plots
