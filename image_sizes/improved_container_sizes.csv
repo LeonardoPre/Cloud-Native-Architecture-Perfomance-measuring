@@ -1,0 +1,13 @@
+Container Name, Virtual Size
+web,143MB
+user,185MB
+catalogue,185MB
+ratings,503MB
+shipping,360MB
+payment,99.5MB
+cart,186MB
+dispatch,23.7MB
+mongodb,748MB
+mysql-db,793MB
+rabbitmq,166MB
+redis,30.2MB

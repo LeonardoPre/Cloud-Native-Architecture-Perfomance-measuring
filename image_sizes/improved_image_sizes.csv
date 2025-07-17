@@ -1,0 +1,11 @@
+Image Name,Size
+cart,186MB
+catalogue,185MB
+user,185MB
+dispatch,23.7MB
+payment,99.5MB
+ratings,503MB
+shipping,360MB
+mysql-db,793MB
+web,143MB
+mongodb,748MB

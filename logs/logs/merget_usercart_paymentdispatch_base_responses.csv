@@ -1,0 +1,256 @@
+timestamp,request_type,name,response_time,response_length,exception,success
+1752694286.5390148,GET,/api/catalogue/products (discover),9758.907042007195,,Remote end closed connection without response,False
+1752694286.565279,GET,/api/catalogue/products (discover),9761.156975000631,,Remote end closed connection without response,False
+1752694287.875711,GET,/api/catalogue/products (discover),10088.292830012506,,Remote end closed connection without response,False
+1752694287.890948,GET,/api/catalogue/products (discover),10099.39555200981,,Remote end closed connection without response,False
+1752694287.909846,GET,/api/catalogue/products (discover),10112.900000996888,,Remote end closed connection without response,False
+1752694287.9220831,GET,/api/catalogue/products (discover),10132.594418973895,,Remote end closed connection without response,False
+1752694287.9420958,GET,/api/catalogue/products (discover),10148.486924008466,,Remote end closed connection without response,False
+1752694290.017857,GET,/api/catalogue/products (discover),10216.522802016698,,Remote end closed connection without response,False
+1752694290.035857,GET,/api/catalogue/products (discover),10232.913646002999,,Remote end closed connection without response,False
+1752694290.790835,GET,/api/catalogue/products (discover),9991.983304993482,,Remote end closed connection without response,False
+1752694290.803937,GET,/api/catalogue/products (discover),9997.475267999107,,Remote end closed connection without response,False
+1752694290.822405,GET,/api/catalogue/products (discover),10021.768573002191,,Remote end closed connection without response,False
+1752694290.834555,GET,/api/catalogue/products (discover),10032.285323977703,,Remote end closed connection without response,False
+1752694291.655124,GET,/api/catalogue/products (discover),9845.94580999692,,Remote end closed connection without response,False
+1752694298.939329,GET,/api/catalogue/products (discover),12103.582104988163,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694298.9546812,GET,/api/catalogue/products (discover),12127.495793014532,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694298.964641,GET,/api/catalogue/products (discover),12135.523481993005,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694299.303597,GET,/api/catalogue/products (discover),8443.047253007535,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694299.3192298,GET,/api/catalogue/products (discover),8441.504782007542,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694299.490628,GET,/api/catalogue/products (discover),11646.95799301262,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694299.752003,GET,/api/catalogue/products (discover),7893.301578005776,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694299.775651,GET,/api/catalogue/products (discover),16974.228979001055,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694299.790324,GET,/api/catalogue/products (discover),16982.056291017216,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694300.7512078,GET,/api/catalogue/products (discover),16941.401313000824,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694300.762401,GET,/api/catalogue/products (discover),16954.510510986438,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694300.772646,GET,/api/catalogue/products (discover),16969.77833699202,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694300.786808,GET,/api/catalogue/products (discover),5908.103401015978,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694301.2368908,GET,/api/catalogue/products (discover),16423.891940998146,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694301.56161,GET,/api/catalogue/products (discover),20757.61122899712,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694301.724881,GET,/api/catalogue/products (discover),13883.227479993366,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694304.6846669,GET,/api/catalogue/products (discover),3769.7999730007723,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694305.7955918,GET,/api/catalogue/products (discover),7904.109789000358,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694306.676246,GET,/api/catalogue/products (discover),2748.7842900154646,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694309.789342,GET,/api/catalogue/products (discover),2841.935675998684,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694310.678679,GET,/api/catalogue/products (discover),20821.250384004088,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694311.806248,GET,/api/catalogue/products (discover),1849.274076987058,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694311.817226,GET,/api/catalogue/products (discover),25986.46132001886,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694312.174558,GET,/api/catalogue/products (discover),212.7728370251134,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694312.44121,GET,/api/catalogue/products (discover),1478.3523280057125,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694312.709413,GET,/api/catalogue/products (discover),25878.091449005296,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694313.105551,GET,/api/catalogue/products (discover),1140.7880219921935,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694313.33439,GET,/api/catalogue/products (discover),348.148138000397,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694313.379709,GET,/api/catalogue/products (discover),13449.414495000383,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694314.1792388,GET,/api/catalogue/products (discover),26347.24131200346,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694314.244025,GET,/api/catalogue/products (discover),269.5758059853688,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694314.260742,GET,/api/catalogue/products (discover),282.86423900863156,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694314.271744,GET,/api/catalogue/products (discover),279.92018801160157,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694314.2823172,GET,/api/catalogue/products (discover),292.5887960009277,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694314.94303,GET,/api/catalogue/products (discover),26079.614562011557,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694315.017736,GET,/api/catalogue/products (discover),26172.113109001657,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694315.030032,GET,/api/catalogue/products (discover),26181.768836977426,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694315.228106,GET,/api/catalogue/products (discover),214.459379989421,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694315.238176,GET,/api/catalogue/products (discover),238.12303200247698,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694315.2544289,GET,/api/catalogue/products (discover),260.45748600154184,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694315.362232,GET,/api/catalogue/products (discover),38555.71047501871,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694316.097574,GET,/api/catalogue/products (discover),103.51124600856565,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694316.107786,GET,/api/catalogue/products (discover),105.18785999738611,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694316.1242182,GET,/api/catalogue/products (discover),104.80418999213725,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694316.134092,GET,/api/catalogue/products (discover),112.42974098422565,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694316.678196,GET,/api/catalogue/products (discover),5711.581344017759,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694316.850553,GET,/api/catalogue/products (discover),25994.798091007397,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694317.713938,GET,/api/catalogue/products (discover),25845.95631598495,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694317.7261708,GET,/api/catalogue/products (discover),25856.20511000161,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694318.109906,GET,/api/catalogue/products (discover),38309.99780600541,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694318.1204932,GET,/api/catalogue/products (discover),38322.38248799695,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694318.704289,GET,/api/catalogue/products (discover),25844.309170002816,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694319.910107,GET,/api/catalogue/products (discover),27048.272406012984,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694320.7561758,GET,/api/catalogue/products (discover),26888.794857019093,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694320.8127658,GET,/api/catalogue/products (discover),25941.37442400097,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694321.869133,GET,/api/catalogue/products (discover),26993.619502987713,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694322.757843,GET,/api/catalogue/products (discover),25873.26137800119,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694326.0286982,GET,/api/catalogue/products (discover),29145.89739398798,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694326.040542,GET,/api/catalogue/products (discover),27143.405198003165,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694340.90832,GET,/api/catalogue/products (discover),46030.99599800771,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694348.037985,GET,/api/catalogue/products (discover),58190.33849600237,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694351.3348181,GET,/api/catalogue/products (discover),66517.9526520078,,502 Server Error: Bad Gateway for url: /api/catalogue/products (discover),False
+1752694358.9966269,GET,/api/catalogue/products (discover),67131.27570197685,,Remote end closed connection without response,False
+1752694360.1286001,GET,/api/catalogue/products (discover),67257.86949001485,,Remote end closed connection without response,False
+1752694360.138728,GET,/api/catalogue/products (discover),67274.0729249781,,Remote end closed connection without response,False
+1752694360.148701,GET,/api/catalogue/products (discover),67280.50044199335,,Remote end closed connection without response,False
+1752694360.160671,GET,/api/catalogue/products (discover),66294.6517970122,,Remote end closed connection without response,False
+1752694361.009366,GET,/api/catalogue/products (discover),65119.31039500632,,Remote end closed connection without response,False
+1752694362.122453,GET,/api/catalogue/products (discover),64232.24117400241,,Remote end closed connection without response,False
+1752694362.132549,GET,/api/catalogue/products (discover),67258.50787898526,,Remote end closed connection without response,False
+1752694362.14432,GET,/api/catalogue/products (discover),64250.83247901057,,Remote end closed connection without response,False
+1752694362.153484,GET,/api/catalogue/products (discover),64266.716201993404,,Remote end closed connection without response,False
+1752694362.176558,GET,/api/catalogue/products (discover),64288.01872700569,,Remote end closed connection without response,False
+1752694362.1860301,GET,/api/catalogue/products (discover),63292.1141939878,,Remote end closed connection without response,False
+1752694363.030849,GET,/api/catalogue/products (discover),63130.22417301545,,Remote end closed connection without response,False
+1752694363.0431612,GET,/api/catalogue/products (discover),63137.607002980076,,Remote end closed connection without response,False
+1752694363.052842,GET,/api/catalogue/products (discover),67171.54280701652,,Remote end closed connection without response,False
+1752694363.062238,GET,/api/catalogue/products (discover),67179.17362798471,,Remote end closed connection without response,False
+1752694363.073667,GET,/api/catalogue/products (discover),67181.71833798988,,Remote end closed connection without response,False
+1752694363.083172,GET,/api/catalogue/products (discover),67203.74873300898,,Remote end closed connection without response,False
+1752694363.09234,GET,/api/catalogue/products (discover),64185.7335959794,,Remote end closed connection without response,False
+1752694363.104032,GET,/api/catalogue/products (discover),63205.43782701134,,Remote end closed connection without response,False
+1752694363.113591,GET,/api/catalogue/products (discover),64217.89305398124,,Remote end closed connection without response,False
+1752694363.123252,GET,/api/catalogue/products (discover),63220.91766499216,,Remote end closed connection without response,False
+1752694363.1348412,GET,/api/catalogue/products (discover),63222.45950598153,,Remote end closed connection without response,False
+1752694363.144356,GET,/api/catalogue/products (discover),63230.01944099087,,Remote end closed connection without response,False
+1752694363.154171,GET,/api/catalogue/products (discover),63233.76952801482,,Remote end closed connection without response,False
+1752694363.1655512,GET,/api/catalogue/products (discover),63243.24687299668,,Remote end closed connection without response,False
+1752694363.174757,GET,/api/catalogue/products (discover),63246.55417300528,,Remote end closed connection without response,False
+1752694363.183887,GET,/api/catalogue/products (discover),62274.50403498369,,Remote end closed connection without response,False
+1752694363.195148,GET,/api/catalogue/products (discover),62277.07267200458,,Remote end closed connection without response,False
+1752694363.204692,GET,/api/catalogue/products (discover),62298.68375699152,,Remote end closed connection without response,False
+1752694363.2139251,GET,/api/catalogue/products (discover),62301.258281979244,,Remote end closed connection without response,False
+1752694363.225373,GET,/api/catalogue/products (discover),61314.53267802135,,Remote end closed connection without response,False
+1752694363.2357702,GET,/api/catalogue/products (discover),61323.31028598128,,Remote end closed connection without response,False
+1752694363.245291,GET,/api/catalogue/products (discover),61337.881182989804,,Remote end closed connection without response,False
+1752694363.257014,GET,/api/catalogue/products (discover),61342.91068001767,,Remote end closed connection without response,False
+1752694363.266161,GET,/api/catalogue/products (discover),61340.971308993176,,Remote end closed connection without response,False
+1752694363.275331,GET,/api/catalogue/products (discover),61366.156706993934,,Remote end closed connection without response,False
+1752694363.2869089,GET,/api/catalogue/products (discover),61363.97921197931,,Remote end closed connection without response,False
+1752694363.296586,GET,/api/catalogue/products (discover),61380.361878022086,,Remote end closed connection without response,False
+1752694364.107222,GET,/api/catalogue/products (discover),67218.47537701251,,Remote end closed connection without response,False
+1752694364.117258,GET,/api/catalogue/products (discover),73257.91980500799,,Remote end closed connection without response,False
+1752694364.126556,GET,/api/catalogue/products (discover),73263.189210993,,Remote end closed connection without response,False
+1752694364.135776,GET,/api/catalogue/products (discover),73269.09074900323,,Remote end closed connection without response,False
+1752694364.14498,GET,/api/catalogue/products (discover),73262.72819799487,,Remote end closed connection without response,False
+1752694364.1540859,GET,/api/catalogue/products (discover),73274.0788400115,,Remote end closed connection without response,False
+1752694364.163143,GET,/api/catalogue/products (discover),73287.56967798108,,Remote end closed connection without response,False
+1752694364.172172,GET,/api/catalogue/products (discover),67285.1587139885,,Remote end closed connection without response,False
+1752694364.18117,GET,/api/catalogue/products (discover),61259.29874298163,,Remote end closed connection without response,False
+1752694364.190202,GET,/api/catalogue/products (discover),61274.14358701208,,Remote end closed connection without response,False
+1752694364.199372,GET,/api/catalogue/products (discover),61281.1408850248,,Remote end closed connection without response,False
+1752694364.208719,GET,/api/catalogue/products (discover),61288.532910024514,,Remote end closed connection without response,False
+1752694364.218215,GET,/api/catalogue/products (discover),61294.189968990395,,Remote end closed connection without response,False
+1752694365.0872629,GET,/api/catalogue/products (discover),61164.53913800069,,Remote end closed connection without response,False
+1752694365.096997,GET,/api/catalogue/products (discover),61170.82138900878,,Remote end closed connection without response,False
+1752694365.106221,GET,/api/catalogue/products (discover),61171.58081298112,,Remote end closed connection without response,False
+1752694365.115336,GET,/api/catalogue/products (discover),61190.82212098874,,Remote end closed connection without response,False
+1752694366.0511239,GET,/api/catalogue/products (discover),61113.16483002156,,Remote end closed connection without response,False
+1752694366.061064,GET,/api/catalogue/products (discover),67152.66436900129,,Remote end closed connection without response,False
+1752694366.070587,GET,/api/catalogue/products (discover),61134.35916200979,,Remote end closed connection without response,False
+1752694366.08031,GET,/api/catalogue/products (discover),61145.8372399793,,Remote end closed connection without response,False
+1752694366.090442,GET,/api/catalogue/products (discover),61157.74350700667,,Remote end closed connection without response,False
+1752694366.102398,GET,/api/catalogue/products (discover),61161.929433990736,,Remote end closed connection without response,False
+1752694366.1119459,GET,/api/catalogue/products (discover),61182.0726050064,,Remote end closed connection without response,False
+1752694366.9978712,GET,/api/catalogue/products (discover),67093.88616398792,,Remote end closed connection without response,False
+1752694367.0082061,GET,/api/catalogue/products (discover),73143.73685399187,,Remote end closed connection without response,False
+1752694367.998205,GET,/api/catalogue/products (discover),62068.158378009684,,Remote end closed connection without response,False
+1752694368.007709,GET,/api/catalogue/products (discover),85203.9076660003,,Remote end closed connection without response,False
+1752694368.01688,GET,/api/catalogue/products (discover),67109.0506509936,,Remote end closed connection without response,False
+1752694368.025884,GET,/api/catalogue/products (discover),62090.69010001258,,Remote end closed connection without response,False
+1752694368.034809,GET,/api/catalogue/products (discover),62095.716131007066,,Remote end closed connection without response,False
+1752694368.0437279,GET,/api/catalogue/products (discover),62111.85991001548,,Remote end closed connection without response,False
+1752694368.052748,GET,/api/catalogue/products (discover),62119.20411398751,,Remote end closed connection without response,False
+1752694368.062103,GET,/api/catalogue/products (discover),62124.842096003704,,Remote end closed connection without response,False
+1752694368.071373,GET,/api/catalogue/products (discover),61121.408913022606,,Remote end closed connection without response,False
+1752694368.080495,GET,/api/catalogue/products (discover),61140.94387998921,,Remote end closed connection without response,False
+1752694368.0895748,GET,/api/catalogue/products (discover),61144.407756015426,,Remote end closed connection without response,False
+1752694368.09961,GET,/api/catalogue/products (discover),61162.08935299073,,Remote end closed connection without response,False
+1752694368.1089332,GET,/api/catalogue/products (discover),61166.39192501316,,Remote end closed connection without response,False
+1752694368.9975538,GET,/api/catalogue/products (discover),61052.633268991485,,Remote end closed connection without response,False
+1752694369.007461,GET,/api/catalogue/products (discover),60053.895499993814,,Remote end closed connection without response,False
+1752694369.016671,GET,/api/catalogue/products (discover),60078.6724339996,,Remote end closed connection without response,False
+1752694369.025701,GET,/api/catalogue/products (discover),60085.90430399636,,Remote end closed connection without response,False
+1752694369.034789,GET,/api/catalogue/products (discover),85228.07053499855,,Remote end closed connection without response,False
+1752694369.0437918,GET,/api/catalogue/products (discover),61103.44703600276,,Remote end closed connection without response,False
+1752694369.0528781,GET,/api/catalogue/products (discover),61110.90527102351,,Remote end closed connection without response,False
+1752694369.0619159,GET,/api/catalogue/products (discover),61123.245355003746,,Remote end closed connection without response,False
+1752694369.0709682,GET,/api/catalogue/products (discover),61134.12180202431,,Remote end closed connection without response,False
+1752694369.997601,GET,/api/catalogue/products (discover),60047.442139999475,,Remote end closed connection without response,False
+1752694370.00695,GET,/api/catalogue/products (discover),60060.191742988536,,Remote end closed connection without response,False
+1752694370.016444,GET,/api/catalogue/products (discover),60064.68808997306,,Remote end closed connection without response,False
+1752694370.025527,GET,/api/catalogue/products (discover),60077.014199021505,,Remote end closed connection without response,False
+1752694370.034529,GET,/api/catalogue/products (discover),60081.139386980794,,Remote end closed connection without response,False
+1752694371.053162,GET,/api/catalogue/products (discover),60087.949270004174,,Remote end closed connection without response,False
+1752694371.062613,GET,/api/catalogue/products (discover),60102.679800009355,,Remote end closed connection without response,False
+1752694371.071262,GET,/api/catalogue/products (discover),60109.66829099925,,Remote end closed connection without response,False
+1752694372.045038,GET,/api/catalogue/products (discover),60085.14257799834,,Remote end closed connection without response,False
+1752694372.053816,GET,/api/catalogue/products (discover),60082.427176996134,,Remote end closed connection without response,False
+1752694372.062718,GET,/api/catalogue/products (discover),85223.9794289926,,Remote end closed connection without response,False
+1752694372.0712051,GET,/api/catalogue/products (discover),60090.53599499748,,Remote end closed connection without response,False
+1752694372.079659,GET,/api/catalogue/products (discover),60110.05476399441,,Remote end closed connection without response,False
+1752694372.0880692,GET,/api/catalogue/products (discover),60120.890274003614,,Remote end closed connection without response,False
+1752694372.998668,GET,/api/catalogue/products (discover),64046.97137698531,,Remote end closed connection without response,False
+1752694373.007893,GET,/api/catalogue/products (discover),73091.74370398978,,Remote end closed connection without response,False
+1752694373.016734,GET,/api/catalogue/products (discover),73091.86734698596,,Remote end closed connection without response,False
+1752694373.025183,GET,/api/catalogue/products (discover),73098.56198698981,,Remote end closed connection without response,False
+1752694373.03357,GET,/api/catalogue/products (discover),64084.23035501619,,Remote end closed connection without response,False
+1752694373.0419571,GET,/api/catalogue/products (discover),62084.102630004054,,Remote end closed connection without response,False
+1752694373.050783,GET,/api/catalogue/products (discover),60068.32334399223,,Remote end closed connection without response,False
+1752694373.059156,GET,/api/catalogue/products (discover),60082.46503499686,,Remote end closed connection without response,False
+1752694373.0675688,GET,/api/catalogue/products (discover),60083.394179993775,,Remote end closed connection without response,False
+1752694373.0777018,GET,/api/catalogue/products (discover),60104.47730001761,,Remote end closed connection without response,False
+1752694373.086636,GET,/api/catalogue/products (discover),60111.6150720045,,Remote end closed connection without response,False
+1752694373.095063,GET,/api/catalogue/products (discover),60116.7364300054,,Remote end closed connection without response,False
+1752694373.103909,GET,/api/catalogue/products (discover),60123.29109600978,,Remote end closed connection without response,False
+1752694373.9958332,GET,/api/catalogue/products (discover),86161.5680840041,,Remote end closed connection without response,False
+1752694374.004834,GET,/api/catalogue/products (discover),85166.7257299996,,Remote end closed connection without response,False
+1752694374.01359,GET,/api/catalogue/products (discover),85173.67983597796,,Remote end closed connection without response,False
+1752694374.022198,GET,/api/catalogue/products (discover),85180.39783099084,,Remote end closed connection without response,False
+1752694374.030926,GET,/api/catalogue/products (discover),85187.0321869792,,Remote end closed connection without response,False
+1752694374.0394812,GET,/api/catalogue/products (discover),86203.45284999348,,Remote end closed connection without response,False
+1752694374.0480871,GET,/api/catalogue/products (discover),85197.04792599077,,Remote end closed connection without response,False
+1752694374.05656,GET,/api/catalogue/products (discover),85203.2852639968,,Remote end closed connection without response,False
+1752694374.064985,GET,/api/catalogue/products (discover),73142.61655599694,,Remote end closed connection without response,False
+1752694374.073438,GET,/api/catalogue/products (discover),73153.56640800019,,Remote end closed connection without response,False
+1752694374.08201,GET,/api/catalogue/products (discover),73170.91230899678,,Remote end closed connection without response,False
+1752694374.0903308,GET,/api/catalogue/products (discover),60110.438083007466,,Remote end closed connection without response,False
+1752694374.098798,GET,/api/catalogue/products (discover),60104.2820889852,,Remote end closed connection without response,False
+1752694374.1072772,GET,/api/catalogue/products (discover),60130.65315899439,,Remote end closed connection without response,False
+1752694374.11626,GET,/api/catalogue/products (discover),60134.71439600107,,Remote end closed connection without response,False
+1752694374.995494,GET,/api/catalogue/products (discover),60007.6210469997,,Remote end closed connection without response,False
+1752694375.004323,GET,/api/catalogue/products (discover),60001.16643399815,,Remote end closed connection without response,False
+1752694375.0129762,GET,/api/catalogue/products (discover),98203.6118840042,,Remote end closed connection without response,False
+1752694375.0215821,GET,/api/catalogue/products (discover),98192.98032700317,,Remote end closed connection without response,False
+1752694375.0299919,GET,/api/catalogue/products (discover),86173.30959299579,,Remote end closed connection without response,False
+1752694375.038475,GET,/api/catalogue/products (discover),85194.2062159942,,Remote end closed connection without response,False
+1752694375.047503,GET,/api/catalogue/products (discover),85192.42399101495,,Remote end closed connection without response,False
+1752694375.0563111,GET,/api/catalogue/products (discover),85210.19411401358,,Remote end closed connection without response,False
+1752694375.064966,GET,/api/catalogue/products (discover),60075.376977009,,Remote end closed connection without response,False
+1752694375.0736058,GET,/api/catalogue/products (discover),60082.45846800855,,Remote end closed connection without response,False
+1752694375.0825331,GET,/api/catalogue/products (discover),60089.776257023914,,Remote end closed connection without response,False
+1752694375.09136,GET,/api/catalogue/products (discover),60079.27317399299,,Remote end closed connection without response,False
+1752694375.100074,GET,/api/catalogue/products (discover),60103.14987500897,,Remote end closed connection without response,False
+1752694375.109256,GET,/api/catalogue/products (discover),60110.569431009935,,Remote end closed connection without response,False
+1752694375.9963782,GET,/api/catalogue/products (discover),59972.43194101611,,Remote end closed connection without response,False
+1752694376.005942,GET,/api/catalogue/products (discover),85148.1431289867,,Remote end closed connection without response,False
+1752694376.014751,GET,/api/catalogue/products (discover),85160.41462201974,,Remote end closed connection without response,False
+1752694376.023309,GET,/api/catalogue/products (discover),60006.73036798253,,Remote end closed connection without response,False
+1752694376.031801,GET,/api/catalogue/products (discover),60026.11331600929,,Remote end closed connection without response,False
+1752694376.040231,GET,/api/catalogue/products (discover),60032.76136601926,,Remote end closed connection without response,False
+1752694376.048831,GET,/api/catalogue/products (discover),60034.32078199694,,Remote end closed connection without response,False
+1752694376.057417,GET,/api/catalogue/products (discover),60047.435792017495,,Remote end closed connection without response,False
+1752694376.065898,GET,/api/catalogue/products (discover),60053.786101023434,,Remote end closed connection without response,False
+1752694377.0445938,GET,/api/catalogue/products (discover),98255.81747698016,,Remote end closed connection without response,False
+1752694377.053344,GET,/api/catalogue/products (discover),85197.6726950088,,Remote end closed connection without response,False
+1752694377.0618858,GET,/api/catalogue/products (discover),98265.14271998894,,Remote end closed connection without response,False
+1752694377.070293,GET,/api/catalogue/products (discover),98279.71110399812,,Remote end closed connection without response,False
+1752694377.07869,GET,/api/catalogue/products (discover),98286.4469329943,,Remote end closed connection without response,False
+1752694377.087105,GET,/api/catalogue/products (discover),98293.24558199733,,Remote end closed connection without response,False
+1752694377.095563,GET,/api/catalogue/products (discover),85238.07818998466,,Remote end closed connection without response,False
+1752694378.1137989,GET,/api/catalogue/products (discover),98308.57010598993,,Remote end closed connection without response,False
+1752694379.201439,GET,/api/catalogue/products (discover),85338.74271597597,,Remote end closed connection without response,False
+1752694379.212034,GET,/api/catalogue/products (discover),85342.62554900488,,Remote end closed connection without response,False
+1752694380.1723,GET,/api/catalogue/products (discover),98372.11030698381,,Remote end closed connection without response,False
+1752694380.181323,GET,/api/catalogue/products (discover),98369.86988098943,,Remote end closed connection without response,False
+1752694380.18979,GET,/api/catalogue/products (discover),98387.81295600347,,Remote end closed connection without response,False
+1752694380.700555,GET,/api/catalogue/products (discover),98892.67174500856,,Remote end closed connection without response,False
+1752694381.10385,GET,/api/catalogue/products (discover),98296.69281601673,,Remote end closed connection without response,False
+1752694381.111997,GET,/api/catalogue/products (discover),98306.50081299245,,Remote end closed connection without response,False
+1752694382.003671,GET,/api/catalogue/products (discover),98198.48764300696,,Remote end closed connection without response,False
+1752694382.0118358,GET,/api/catalogue/products (discover),85120.74014497921,,Remote end closed connection without response,False
+1752694383.1953049,GET,/api/catalogue/products (discover),98374.9052080093,,Remote end closed connection without response,False
+1752694383.2066612,GET,/api/catalogue/products (discover),98387.94261400471,,Remote end closed connection without response,False
+1752694383.3594701,GET,/api/catalogue/products (discover),98544.15299501852,,Remote end closed connection without response,False
+1752694384.093087,GET,/api/catalogue/products (discover),98268.19571398664,,Remote end closed connection without response,False
+1752694384.101287,GET,/api/catalogue/products (discover),98279.67827400425,,Remote end closed connection without response,False
+1752694384.355403,GET,/api/catalogue/products (discover),98532.15367498342,,Remote end closed connection without response,False
+1752694384.363543,GET,/api/catalogue/products (discover),98543.68662301567,,Remote end closed connection without response,False
+1752694385.067391,GET,/api/catalogue/products (discover),98241.33580300258,,Remote end closed connection without response,False
+1752694385.075372,GET,/api/catalogue/products (discover),98251.07487899368,,Remote end closed connection without response,False

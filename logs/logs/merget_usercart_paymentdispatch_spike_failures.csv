@@ -1,0 +1,7 @@
+Method,Name,Error,Occurrences
+GET,/,RemoteDisconnected('Remote end closed connection without response'),12
+GET,/api/catalogue/categories,RemoteDisconnected('Remote end closed connection without response'),317
+GET,/api/catalogue/products (discover),HTTPError('502 Server Error: Bad Gateway for url: /api/catalogue/products (discover)'),19
+GET,/api/catalogue/products (discover),RemoteDisconnected('Remote end closed connection without response'),196
+GET,/api/cart/add/:uuid/:sku/:qty,RemoteDisconnected('Remote end closed connection without response'),44
+GET,/api/catalogue/products,RemoteDisconnected('Remote end closed connection without response'),317

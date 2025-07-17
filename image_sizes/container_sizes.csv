@@ -1,0 +1,13 @@
+Container Name,Virtual Size
+web,143MB
+ratings,503MB
+shipping,590MB
+dispatch,490MB
+payment,1.06GB
+user,256MB
+cart,257MB
+catalogue,255MB
+rabbitmq:3.8-management-alpine,166MB
+mysql-db,793MB
+mongodb,748MB
+redis:6.2-alpine,30.2MB

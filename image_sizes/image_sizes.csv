@@ -1,0 +1,13 @@
+Image Name,Size
+dispatch,490MB
+ratings,503MB
+payment,1.06GB
+mysql-db,793MB
+redis:6.2-alpine,30.2MB
+web,143MB
+shipping,590MB
+catalogue,255MB
+user,256MB
+mongodb,748MB
+cart,257MB
+rabbitmq:3.8-management-alpine,166MB
