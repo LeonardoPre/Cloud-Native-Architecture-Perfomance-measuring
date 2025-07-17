@@ -1,0 +1,40 @@
+Count,Message,Traceback,Nodes
+148,'Shopper' object has no attribute 'uuid',"  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/venv/lib/python3.13/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/venv/lib/python3.13/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/venv/lib/python3.13/site-packages/locust/user/task.py"", line 385, in execute_task
+    task(self)
+    ~~~~^^^^^^
+  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/locust/final_logs/locustfile_spike.py"", line 140, in add_items
+    response = self.client.get(f""/api/cart/add/{self.uuid}/{sku}/{qty}"", name=""/api/cart/add/:uuid/:sku/:qty"")
+                                                ^^^^^^^^^
+",local
+37,'Shopper' object has no attribute 'uuid',"  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/venv/lib/python3.13/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/venv/lib/python3.13/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/venv/lib/python3.13/site-packages/locust/user/task.py"", line 385, in execute_task
+    task(self)
+    ~~~~^^^^^^
+  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/locust/final_logs/locustfile_spike.py"", line 149, in update_random_item
+    response = self.client.get(f""/api/cart/cart/{self.uuid}"", name=""/api/cart/cart/:uuid"")
+                                                 ^^^^^^^^^
+",local
+2,'Shopper' object has no attribute 'uuid',"  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/venv/lib/python3.13/site-packages/locust/user/task.py"", line 340, in run
+    self.execute_next_task()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/venv/lib/python3.13/site-packages/locust/user/task.py"", line 373, in execute_next_task
+    self.execute_task(self._task_queue.popleft())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/venv/lib/python3.13/site-packages/locust/user/task.py"", line 385, in execute_task
+    task(self)
+    ~~~~^^^^^^
+  File ""/Users/eliasinguanta/Desktop/CNAE/performance_measuring/locust/final_logs/locustfile_spike.py"", line 226, in checkout
+    response = self.client.post(f""/api/shipping/confirm/{self.uuid}"", json=getattr(self, ""shipping"", {}), name=""/api/shipping/confirm/:uuid"")
+                                                         ^^^^^^^^^
+",local
